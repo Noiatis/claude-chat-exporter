@@ -44,6 +44,7 @@ Unofficial browser extension for **Chrome and Firefox** to export your [claude.a
 - 📥 **Manual:** download the zip for your browser from [Releases](../../releases).
   - 🟢 **Chrome:** unzip → `chrome://extensions` → turn on Developer mode → Load unpacked
   - 🦊 **Firefox:** `about:debugging#/runtime/this-firefox` → Load Temporary Add-on → pick `manifest.json`
+    - Needs Firefox 140 or newer. A temporary add-on is removed when Firefox closes, so load it again after a restart.
 
 ---
 

@@ -42,6 +42,7 @@
 - 📥 **دستی:** از بخش [Releases](../../releases) فایل zip مرورگرتان را بگیرید.
   - 🟢 **کروم:** از حالت فشرده درآورید ← `chrome://extensions` ← روشن کردن Developer mode ← Load unpacked
   - 🦊 **فایرفاکس:** `about:debugging#/runtime/this-firefox` ← Load Temporary Add-on ← انتخاب `manifest.json`
+    - حداقل نسخه‌ی فایرفاکس ۱۴۰ لازم است. افزونه‌ی موقت با بسته‌شدن فایرفاکس حذف می‌شود و بعد از راه‌اندازی دوباره باید دوباره بارگذاری شود.
 
 ---
 
