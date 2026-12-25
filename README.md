@@ -26,6 +26,7 @@ Unofficial browser extension for **Chrome and Firefox** to export your [claude.a
 | 🧩 | **Artifacts and files** | Every artifact version, files Claude created (with later edits applied), uploads and Project instructions. |
 | 🛡️ | **Redaction** | Optionally strips API keys and tokens, and separately phone numbers and e-mail addresses. All your options are remembered. |
 | 🎛️ | **Fine-grained options** | Include Claude's "thinking" and tool details, export all edit/retry branches (all off by default), choose images (all / last 10 / none) and audio/video for the transfer pack, and set its token budget (60k / 120k / 170k / no cap). |
+| 🔤 | **Persian and English interface** | Switch the language with the button in the panel header or the toolbar popup. The offline reader, backup index and import guide follow the language you chose. Persian is the default. |
 
 ---
 
@@ -33,7 +34,7 @@ Unofficial browser extension for **Chrome and Firefox** to export your [claude.a
 
 | This chat | Import |
 |---|---|
-| <img src="docs/store-assets/panel-single.png" alt="Export options for one chat" width="300"> | <img src="docs/store-assets/panel-import.png" alt="Import: pick a chat and how to continue" width="300"> |
+| <img src="docs/store-assets/panel-single-en.png" alt="Export options for one chat" width="300"> | <img src="docs/store-assets/panel-import-en.png" alt="Import: pick a chat and how to continue" width="300"> |
 
 ---
 
@@ -43,6 +44,7 @@ Unofficial browser extension for **Chrome and Firefox** to export your [claude.a
 - 📥 **Manual:** download the zip for your browser from [Releases](../../releases).
   - 🟢 **Chrome:** unzip → `chrome://extensions` → turn on Developer mode → Load unpacked
   - 🦊 **Firefox:** `about:debugging#/runtime/this-firefox` → Load Temporary Add-on → pick `manifest.json`
+    - Needs Firefox 140 or newer. A temporary add-on is removed when Firefox closes, so load it again after a restart.
 
 ---
 
